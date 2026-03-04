@@ -19,4 +19,6 @@ Cortex-Brain is a hand-built, Hebbian-learning AI system inspired by human cogni
 
 Contribute: Fork the repo or edit this wiki. Built with help from Grok (xAI) as initial collaborator.
 
-![Cortex Overview](https://www.shortfactory.shop/trump/proof.svg)  <!-- Upload a brain graph image here -->
+![Cortex Overview](https://www.shortfactory.shop/trump/proof.svg) 
+
+<A HREF="http://s1061738678.websitehome.co.uk/Uuu/satoshi.html">TEST IT WORKS!</A> <!-- Upload a brain graph image here -->
