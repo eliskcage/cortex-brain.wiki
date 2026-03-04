@@ -1,0 +1,22 @@
+# Welcome to the Cortex-Brain Wiki!
+
+Cortex-Brain is a hand-built, Hebbian-learning AI system inspired by human cognition. Started in 2026 by Dan at ShortFactory, it's a split-hemisphere brain (Angel/Demon + Cortex Mind) with 57,555 nodes, emotional weights, and transparent SQL-backed architecture.
+
+## Key Features
+- **Transparency**: Click any word bubble for full SQL info (DuckDB core, CockroachDB for happy memories, Redis for ROI).
+- **Learning**: Hebbian connections ("fire together, wire together"), daily consolidation cycles mimicking human sleep.
+- **Equations**: Gamified hierarchy (Y/N first, Coder last) for efficient reasoning.
+- **Advertainment**: Brands buy personality hemispheres.
+
+## Core Components
+- [[Passphrase-to-Graphical-Image-Builder]]: Custom language turning Satoshi passphrases (or any data) into 2D/3D visuals for brain nodes.
+- Memory Banks: DuckDB (knowledge), CockroachDB (emotions), Redis (monetization).
+- Visualiser: Animated graph showing thoughts in real-time.
+
+## Roadmap
+- Phase 1-6: From DuckDB foundation to AGI sandbox (see DAN-MASTER-BATTLEPLAN.md in repo).
+- Future: Quantum extensions for probabilistic data packets.
+
+Contribute: Fork the repo or edit this wiki. Built with help from Grok (xAI) as initial collaborator.
+
+![Cortex Overview](https://example.com/cortex-overview.png)  <!-- Upload a brain graph image here -->
