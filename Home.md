@@ -22,3 +22,20 @@ Contribute: Fork the repo or edit this wiki. Built with help from Grok (xAI) as 
 ![Cortex Overview](https://www.shortfactory.shop/trump/proof.svg) 
 
 <A HREF="http://s1061738678.websitehome.co.uk/Uuu/satoshi.html">TEST IT WORKS!</A> <!-- Upload a brain graph image here -->
+
+
+## Visual Data Nodes – The Graphical Revolution
+
+A core innovation is converting any data chunk (Satoshi BIP39 passphrases, memories, text, etc.) into compact graphical nodes. These visuals feed directly into Cortex as embeddings—denser and faster to query than raw text.
+
+- **2D Circular Builder** → Lines radiate from center to points on circumference encoding letters/numbers/symbols.
+- **3D Volumetric Helix/Sphere** → Radius axes per degree explode capacity (far beyond DNA helix density).
+- **Quantum Future** → Shapes split into probabilistic wave packets for superposition storage.
+
+See dedicated page: [[Passphrase-to-Graphical-Image-Builder]]
+
+![Circular mnemonic diagram example](https://i.sstatic.net/f9yJ9.png)
+*(Radiating lines in a circle—adapt for BIP39 letter/number pointing)*
+
+![Sunburst-style circular data layout](https://i.sstatic.net/0YNW8.png)
+*(Hierarchical circular encoding—conceptual fit for wordlist mapping)*
