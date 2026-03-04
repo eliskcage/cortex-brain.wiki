@@ -38,4 +38,4 @@ This module turns BIP39 passphrases (12/24 words from the 2048-word list) or any
 
 See [BIP39 Spec](https://github.com/bitcoin/bips/blob/master/bip-0039.mediawiki) for base. Expand to non-passphrase data (e.g., memories as colored helices).
 
-![2D Circle Example](https://example.com/2d-circle-mnemonic.png)  <!-- Add your own render -->
+![2D Circle Example](https://www.shortfactory.shop/trump/proof.svg)  <!-- Add your own render -->
