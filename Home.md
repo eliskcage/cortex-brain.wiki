@@ -91,3 +91,30 @@ Transforms BIP39 mnemonic phrases (12/24 words from 2048-word list) or arbitrary
 - Test link (from Home): [Satoshi Test](http://s1061738678.websitehome.co.uk/Uuu/satoshi.html)
 
 Expand this with code snippets, more renders, or quantum math when ready.
+
+<div style="display: flex; flex-wrap: wrap; gap: 20px; margin: 24px 0;">
+  <a href="http://s1061738678.websitehome.co.uk/360-orb.html" style="display: inline-flex; align-items: center; gap: 10px; background: linear-gradient(135deg, #0c1220, #111827); color: #00ff9d; border: 1px solid #00ff9d33; padding: 14px 28px; border-radius: 12px; text-decoration: none; font-family: 'DM Mono', monospace; font-weight: 500; transition: all 0.25s; box-shadow: 0 0 12px rgba(0,255,157,0.15);">
+    <span style="font-size: 1.3em;">🌐</span> 360° Orb
+  </a>
+
+  <a href="http://s1061738678.websitehome.co.uk/orb-data-capacity.html" style="display: inline-flex; align-items: center; gap: 10px; background: linear-gradient(135deg, #0c1220, #111827); color: #00ff9d; border: 1px solid #00ff9d33; padding: 14px 28px; border-radius: 12px; text-decoration: none; font-family: 'DM Mono', monospace; font-weight: 500; transition: all 0.25s; box-shadow: 0 0 12px rgba(0,255,157,0.15);">
+    <span style="font-size: 1.3em;">📊</span> Data Capacity
+  </a>
+
+  <a href="http://s1061738678.websitehome.co.uk/cortex-collision.html" style="display: inline-flex; align-items: center; gap: 10px; background: linear-gradient(135deg, #0c1220, #111827); color: #00ff9d; border: 1px solid #00ff9d33; padding: 14px 28px; border-radius: 12px; text-decoration: none; font-family: 'DM Mono', monospace; font-weight: 500; transition: all 0.25s; box-shadow: 0 0 12px rgba(0,255,157,0.15);">
+    <span style="font-size: 1.3em;">⚡</span> Collision Mechanism
+  </a>
+
+  <a href="http://s1061738678.websitehome.co.uk/cortex-power.html" style="display: inline-flex; align-items: center; gap: 10px; background: linear-gradient(135deg, #0c1220, #111827); color: #00ff9d; border: 1px solid #00ff9d33; padding: 14px 28px; border-radius: 12px; text-decoration: none; font-family: 'DM Mono', monospace; font-weight: 500; transition: all 0.25s; box-shadow: 0 0 12px rgba(0,255,157,0.15);">
+    <span style="font-size: 1.3em;">🧠</span> Cortex Power
+  </a>
+</div>
+
+<style>
+  a:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 8px 24px rgba(0,255,157,0.35);
+    border-color: #00ff9d;
+    background: linear-gradient(135deg, #111827, #0c1220) !important;
+  }
+</style>
