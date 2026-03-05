@@ -2,8 +2,6 @@
 <a href="http://s1061738678.websitehome.co.uk/cortex_stage2.docx">pier review1</a>
 <br>
 <a href="http://s1061738678.websitehome.co.uk/cortex_stage2.docx">pier review2</a><br>
-
-
 <a href="http://s1061738678.websitehome.co.uk/cortex_stage3.docx">pier review3</a><br>
 
 Cortex-Brain is a hand-built, Hebbian-learning AI system inspired by human cognition. Started in 2026 by Dan at ShortFactory, it's a split-hemisphere brain (Angel/Demon + Cortex Mind) with 57,555 nodes, emotional weights, and transparent SQL-backed architecture.
