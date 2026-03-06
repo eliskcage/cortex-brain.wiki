@@ -101,7 +101,7 @@ Expand this with code snippets, more renders, or quantum math when ready.
     <span style="font-size: 1.3em;">📊</span> Data Capacity
   </a>
 &nbsp;&nbsp;&nbsp;
-  <a href="http://s1061738678.websitehome.co.uk/cortex-collision.html" style="display: inline-flex; align-items: center; gap: 10px; background: linear-gradient(135deg, #0c1220, #111827); color: #00ff9d; border: 1px solid #00ff9d33; padding: 14px 28px; border-radius: 12px; text-decoration: none; font-family: 'DM Mono', monospace; font-weight: 500; transition: all 0.25s; box-shadow: 0 0 12px rgba(0,255,157,0.15);">
+  <a href="http://s1061738678.websitehome.co.uk/cortex-node-forge.html" style="display: inline-flex; align-items: center; gap: 10px; background: linear-gradient(135deg, #0c1220, #111827); color: #00ff9d; border: 1px solid #00ff9d33; padding: 14px 28px; border-radius: 12px; text-decoration: none; font-family: 'DM Mono', monospace; font-weight: 500; transition: all 0.25s; box-shadow: 0 0 12px rgba(0,255,157,0.15);">
     <span style="font-size: 1.3em;">⚡</span> Collision Mechanism
   </a>
 &nbsp;&nbsp;&nbsp;
