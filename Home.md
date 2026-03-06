@@ -10,7 +10,7 @@ Cortex-Brain is a hand-built, Hebbian-learning AI system inspired by human cogni
 ## Key Features
 - **Transparency**: Click any word bubble for full SQL info (DuckDB core, CockroachDB for happy memories, Redis for ROI).
 - **Learning**: Hebbian connections ("fire together, wire together"), daily consolidation cycles mimicking human sleep.
-- **Equations**: Gamified hierarchy (Y/N first, Coder last) for efficient reasoning.
+- **Equations**: Gamified hierarchy (Y/N first, Coder last) for efficient reasoning. (http://s1061738678.websitehome.co.uk/goldenequasion1.png)
 - **Advertainment**: Brands buy personality hemispheres.
 
 ## Core Components
@@ -33,10 +33,11 @@ Contribute: Fork the repo or edit this wiki. Built with help from Grok (xAI) as 
 
 A core innovation is converting any data chunk (Satoshi BIP39 passphrases, memories, text, etc.) into compact graphical nodes. These visuals feed directly into Cortex as embeddings—denser and faster to query than raw text.
 
+- **Equasion self constructed 6/3/2026** →
+![alt](http://s1061738678.websitehome.co.uk/goldenequasion1.png)
 - **2D Circular Builder** → Lines radiate from center to points on circumference encoding letters/numbers/symbols.
 - **3D Volumetric Helix/Sphere** → Radius axes per degree explode capacity (far beyond DNA helix density).
-- **Quantum Future** → Shapes split into probabilistic wave packets for superposition storage.<BR>
-(http://s1061738678.websitehome.co.uk/goldenequasion1.png)
+- **Quantum Future** → Shapes split into probabilistic wave packets for superposition storage.
 
 See dedicated page: [[Passphrase-to-Graphical-Image-Builder]]
 
