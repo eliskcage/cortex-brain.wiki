@@ -35,7 +35,8 @@ A core innovation is converting any data chunk (Satoshi BIP39 passphrases, memor
 
 - **2D Circular Builder** → Lines radiate from center to points on circumference encoding letters/numbers/symbols.
 - **3D Volumetric Helix/Sphere** → Radius axes per degree explode capacity (far beyond DNA helix density).
-- **Quantum Future** → Shapes split into probabilistic wave packets for superposition storage.
+- **Quantum Future** → Shapes split into probabilistic wave packets for superposition storage.<BR>
+(http://s1061738678.websitehome.co.uk/goldenequasion1.png)
 
 See dedicated page: [[Passphrase-to-Graphical-Image-Builder]]
 
