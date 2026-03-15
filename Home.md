@@ -63,8 +63,8 @@ The project has produced five peer-reviewed research papers, a filed UK patent, 
 
 ## Patent
 
-**GB2605434.6** — Method for Encoding Visual Shapes as Parametric Equation Genomes Achieving Autonomous Symbol Grounding
-
+**GB2605434.6** — Method for Encoding Visual Shapes as Parametric Equation Genomes Achieving Autonomous Symbol Grounding<BR>
+<a href="https://www.shortfactory.shop/alive/studio/cortex-live.html">github.com/eliskcage/cortex-live</a>
 Filed: 13 March 2026 at 11:29:22 — UK Intellectual Property Office
 
 [[View patent specification on Zenodo](https://zenodo.org/records/19001006)](https://zenodo.org/records/19001006)
