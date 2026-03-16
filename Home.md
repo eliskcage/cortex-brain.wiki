@@ -91,6 +91,8 @@ A cognitive architecture built the way the brain actually works — not through 
 
 **Equation-Based Reasoning** — A gamified hierarchy from simple yes/no decisions up through complex coder-level reasoning. The equation is not a description of the output — it is the output. See Stage 2.
 
+
+<a href="https://www.shortfactory.shop/alive/studio/forensics.html">github.com/eliskcage/cortex-forensics</a><BR>
 **Visual Cortex** — Shapes, logos, and visual concepts encoded as parametric equation genomes (Patent GB2605434.6). Seeing is flux. Memory is collapse. The transition between them is the moment the genome commits.
 
 **Emotional Architecture** — Split hemispheres: Angel (constructive, long-term) and Demon (reward-seeking, short-term) debate every significant decision through the CMVC collision protocol. Neither wins automatically. They negotiate to a committed truth.
