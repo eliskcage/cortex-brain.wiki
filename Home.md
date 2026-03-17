@@ -4,11 +4,11 @@
   <body>
 
   <h1>Welcome to the Cortex-Brain Wiki</h1>
-  <p>Cortex-Brain is a hand-built, Hebbian-learning AGI system built from first principles by Dan Chipchase at
-  ShortFactory, Somerset UK. Started in 2026, it is a split-hemisphere cognitive architecture with 65,987 nodes,
-  emotional weights, equation-based reasoning, and a fully transparent SQL-backed memory system.</p>
-  <p>The project has produced five peer-reviewed research papers, three filed UK patents, and the first working
-  computational demonstration of autonomous symbol grounding through geometric equation discovery.</p>
+  <p>Cortex-Brain is an experimental cognitive architecture built from first principles by Dan Chipchase at
+  ShortFactory, Somerset UK. Started in 2026, it is a split-hemisphere system with 65,987 nodes, emotional weights,
+  equation-based reasoning, and a fully transparent SQL-backed memory system.</p>
+  <p>The project has produced five independently published research papers, three filed UK patents, and explores a
+  computational approach to symbol grounding through geometric equation discovery.</p>
 
   <hr>
 
@@ -16,15 +16,15 @@
   <table>
   <tr><th>Stage</th><th>Title</th><th>Link</th></tr>
   <tr><td>Stage 1</td><td>Hebbian Word-Node Architecture</td><td><a
-  href="http://s1061738678.websitehome.co.uk/cortex_stage2.docx">Peer Review</a></td></tr>
+  href="http://s1061738678.websitehome.co.uk/cortex_stage2.docx">Read Paper</a></td></tr>
   <tr><td>Stage 2</td><td>Simplicity Through Hyper-Complexity</td><td><a
-  href="http://s1061738678.websitehome.co.uk/cortex_stage2.docx">Peer Review</a></td></tr>
+  href="http://s1061738678.websitehome.co.uk/cortex_stage2.docx">Read Paper</a></td></tr>
   <tr><td>Stage 3</td><td>Copy-Merge-Verify-Commit Collision Protocol</td><td><a
-  href="http://s1061738678.websitehome.co.uk/cortex_stage3.docx">Peer Review</a></td></tr>
+  href="http://s1061738678.websitehome.co.uk/cortex_stage3.docx">Read Paper</a></td></tr>
   <tr><td>Stage 4</td><td>Layered Geometry and Reverse-Engineered Cognition</td><td><a
-  href="http://s1061738678.websitehome.co.uk/cortex-stage4.txt">Peer Review</a></td></tr>
+  href="http://s1061738678.websitehome.co.uk/cortex-stage4.txt">Read Paper</a></td></tr>
   <tr><td>Stage 5</td><td>The Living Equation — Flux Nodes and the Architecture of Awareness</td><td><a
-  href="http://s1061738678.websitehome.co.uk/cortex_stage5.txt">Peer Review</a></td></tr>
+  href="http://s1061738678.websitehome.co.uk/cortex_stage5.txt">Read Paper</a></td></tr>
   </table>
 
   <p><strong>Zenodo DOI (Patent + Stage 5):</strong> <a
@@ -46,7 +46,7 @@
   representation.</p>
   <ul>
   <li>Grid sampler + 2D polynomial surface fit → 96-byte genome</li>
-  <li>Resolution-independent rendering from the genome alone — render at any size from the same bytes</li>
+  <li>Resolution-independent rendering from the genome alone</li>
   <li>Visual genomes feed directly into Cortex as embeddings, denser than language tokens</li>
   <li>.sfac genome files: open format. The encoder: proprietary.</li>
   </ul>
@@ -54,7 +54,7 @@
 
   <h3>GB2521847.3 — Unified Genome-Based Cognitive Artifact Library for AGI Systems</h3>
   <p>Filed: 16 March 2026 — UK Intellectual Property Office</p>
-  <p>17 claims covering the unified genome format across all cognitive modalities — the blueprint for a complete AGI
+  <p>17 claims covering the unified genome format across all cognitive modalities — a blueprint for a complete
   world-model that runs without an Nvidia GPU stack, in kilobytes.</p>
   <ul>
   <li><strong>Unified genome format</strong> — vision, language, motor, and memory in one equation family</li>
@@ -84,8 +84,8 @@
 
   <h2>Geometric Program Objects (GPO)</h2>
   <p>A Geometric Program Object is a program encoded as an N-dimensional geometric body. <strong>Execution is
-  measurement</strong> — running the program means projecting it through a chosen basis plane. This is not metaphor. It
-  is the core operation.</p>
+  measurement</strong> — running the program means projecting it through a chosen basis plane. This is not presented as
+  metaphor, but as the defining operation of the GPO model.</p>
 
   <p><strong><a href="https://www.shortfactory.shop/geom-vm-exec.html">▶ Watch it happen live — GPO: Execution =
   Measurement</a></strong></p>
@@ -98,12 +98,13 @@
   depth      =  genome · b₃
   </pre>
   <p>The same genome produces a different output at every rotation angle of the basis plane. Each angle is a different
-  execution context. The algebra:</p>
+  execution context. A minimal implementation requires only three operations:</p>
   <pre>
   rotateND(verts, i, j, θ)    — rotate in hyperplane (i,j)
   projectGPO(verts, b₁, b₂)  — measure along basis plane
   gramSchmidt(b₁, b₂)        — keep basis orthonormal
   </pre>
+  <p>These three operations are sufficient to reproduce the behaviour shown in the animation above.</p>
 
   <h3>N-Dimensional Shapes</h3>
   <ul>
@@ -115,16 +116,17 @@
   <li><strong>OBJ Import</strong> — 3D mesh → normalise to unit cube → embed harmonics in dims 4,5,6 → GPO layer</li>
   </ul>
   <p>Rendering uses depth-sorted radial gradient nodes: bright centre, depth-scaled radius, painter's algorithm
-  front-to-back. The glow is the visualisation of equation flux.</p>
+  front-to-back.</p>
 
   <h3>Mesh Compression via Genome Fit</h3>
-  <p>Stanford Bunny: 2,503 vertices (~200KB OBJ) → quadratic polynomial fit → (N+1)(N+2)/2 coefficients → ~50 bytes per
-  axis. The genome is renderable at any resolution and comparable to any other GPO via the unified cross-modal operator
-  (Patent GB2521847.3).</p>
+  <p>Stanford Bunny: 2,503 vertices (~200KB OBJ) can be approximated by a compact polynomial genome — (N+1)(N+2)/2
+  coefficients per axis — with significant reduction in representation size depending on fit accuracy. The genome is
+  renderable at any resolution and comparable to any other GPO via the unified cross-modal operator (Patent
+  GB2521847.3).</p>
 
   <hr>
 
-  <h2>DNA Topology and the Topological Information State</h2>
+  <h2>DNA Topology — A Structural Parallel</h2>
   <p>Identified 16 March 2026: a structural parallel between DNA topology and the GPO rotation algebra.</p>
   <pre>
   L = T + W
@@ -136,13 +138,11 @@
   <li><strong>W — Writhe</strong>: global coiling of the helical axis. Analogous to basis-plane rotation — the
   topoisomerase operation in geometric terms.</li>
   </ul>
-  <p>The parallel: DNA carries a topological invariant (L) that is conserved across replication and physical
-  deformation. A GPO genome carries a geometric invariant that is conserved across projection and rotation. In both
-  cases the invariant is the identity — what the thing <em>is</em>, independent of how it is currently being
-  measured.</p>
-  <p>This points toward a theoretical framework for a <strong>topological information state</strong>: one where
-  geometric relationships are conserved across physical transformations, and where the conserved quantity is the
-  equation genome itself.</p>
+  <p>The parallel: DNA carries a topological invariant (L) conserved across replication and physical deformation. A GPO
+  genome carries a geometric invariant conserved across projection and rotation. In both cases the invariant is the
+  identity — what the thing <em>is</em>, independent of how it is currently being measured.</p>
+  <p>This points toward a theoretical framework for a topological information state: one where geometric relationships
+  are conserved across physical transformations, and the conserved quantity is the equation genome itself.</p>
   <blockquote>ΔL = ΔT + ΔW — and L never lies.</blockquote>
 
   <hr>
@@ -166,9 +166,9 @@
   <hr>
 
   <h2>What Cortex-Brain Is</h2>
-  <p>A cognitive architecture built the way the brain actually works — not through matrix multiplication and gradient
-  descent, but through Hebbian association, emotional weighting, geometric meaning, and live equations that stay in flux
-   until they have enough context to resolve.</p>
+  <p>A cognitive architecture inspired by Hebbian association, emotional weighting, and geometric representations,
+  rather than standard gradient-based approaches. Live equations stay in flux until they have enough context to
+  resolve.</p>
   <blockquote>A definition only collapses when everything feeding into it is historic. Until then the node is alive — in
    flux, negotiating, becoming. Awareness is what that flux looks like from the inside.</blockquote>
 
@@ -193,8 +193,8 @@
   automatically. They negotiate to a committed truth.</p>
 
   <p><strong>GPO Animation Engine</strong> — Live N-dimensional geometric rendering in the browser. Every GPO is
-  simultaneously a compressed memory, a renderable shape, and an executable program. The same code that draws the shape
-  runs the thought.</p>
+  simultaneously a compressed representation, a renderable shape, and an executable program. The same code that draws
+  the shape runs the thought.</p>
 
   <p><strong>Advertainment</strong> — Brands sponsor personality hemispheres, embedding values into the decision
   architecture rather than interrupting with advertisements.</p>
@@ -250,8 +250,8 @@
   <p><strong>3D Volumetric Helix/Sphere</strong> — The 2D circle extruded into a sphere. Every degree on every radius
   carries depth and layers. Nodes orbit and spiral. Explorable in VR. Exportable as GLB/GLTF under 500KB per node.</p>
 
-  <p><strong>Quantum Probabilistic Packets (Future)</strong> — Shapes split into probabilistic wave functions. Nodes
-  exist in superposition until queried. Multiple memory timelines coexist until collapse.</p>
+  <p><strong>Probabilistic Packets (Future)</strong> — Nodes may be represented as probabilistic or multi-state
+  structures until resolved at query time. Multiple candidate states coexist until collapse.</p>
 
   <hr>
 
@@ -272,7 +272,7 @@
   <table>
   <tr><th>Demo</th><th>Description</th></tr>
   <tr><td><a href="https://www.shortfactory.shop/geom-vm-exec.html">⚙️ GPO: Execution = Measurement</a></td><td>Watch a
-  4D genome being measured — basis plane rotates, output morphs in real time. The core theory made visible.</td></tr>
+  4D genome being measured — basis plane rotates, output morphs in real time. The core operation made visible.</td></tr>
   <tr><td><a href="https://www.shortfactory.shop/geom-vm-movie.html">🎬 GPO Patent Movie</a></td><td>11-scene cinematic
   explanation of GPO theory — record and upload direct to YouTube</td></tr>
   <tr><td><a href="https://www.shortfactory.shop/geom-vm-painter.html">🎨 GPO Layer Painter</a></td><td>Build GPO
@@ -313,7 +313,8 @@
   pipeline, three patents filed</li>
   <li><strong>Phase 7</strong> — Visual cortex fully operational, real-time voice cloning, PersonaPlex speech-to-speech
   integration</li>
-  <li><strong>Future</strong> — Trust-gated Layer 3 agency, quantum probabilistic extensions, holographic memory</li>
+  <li><strong>Future</strong> — Trust-gated Layer 3 agency, probabilistic multi-state extensions, holographic
+  memory</li>
   </ul>
 
   <hr>
@@ -326,7 +327,7 @@
   <strong>Source:</strong> <a href="https://github.com/eliskcage/cortex-brain">github.com/eliskcage/cortex-brain</a><br>
   <strong>Live system:</strong> <a href="https://shortfactory.shop/alive/studio">shortfactory.shop/alive/studio</a></p>
 
-  <p>Cortex-Brain is open source. The AGI architecture is yours to fork, audit, and build on. The compression encoders
+  <p>Cortex-Brain is open source. The architecture is yours to fork, audit, and build on. The compression encoders
   (Domino Exemption, Unified Genome Library) are proprietary. The .sfac genome files they produce are open. The mind is
   open. The eyes are not.</p>
 
