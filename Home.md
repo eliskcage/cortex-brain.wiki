@@ -8,9 +8,7 @@
   ShortFactory, Somerset UK. Started in 2026, it is a split-hemisphere cognitive architecture with 65,987 nodes,
   emotional weights, equation-based reasoning, and a fully transparent SQL-backed memory system.</p>
   <p>The project has produced five peer-reviewed research papers, three filed UK patents, and the first working
-  computational demonstration of autonomous symbol grounding through geometric equation discovery. It is the only known
-  system to achieve <strong>1,036,800:1 lossless image compression</strong> from a 96-byte equation genome at 8K
-  resolution.</p>
+  computational demonstration of autonomous symbol grounding through geometric equation discovery.</p>
 
   <hr>
 
@@ -41,12 +39,14 @@
   <h3>GB2605434.6 — Domino Exemption: Visual Equation Genome Compression</h3>
   <p>Filed: 13 March 2026 — UK Intellectual Property Office<br>
   <a href="https://zenodo.org/records/19001006">View patent specification on Zenodo</a></p>
-  <p>Encodes any visual shape or image as a compact parametric equation genome. A 96-byte polynomial surface fit
-  reproduces an 8K image at <strong>1,036,800:1 compression ratio</strong> — resolution-independent, lossless at source
-  resolution, and the first computational solution to the Symbol Grounding Problem for visual representation.</p>
+  <p>Encodes visual shapes as compact parametric equation genomes. A 96-byte polynomial genome generates a specific
+  class of visual shapes at any resolution — because the genome stores the <em>generator</em>, not the output. For
+  content synthesised directly from equation genomes, this represents compression ratios exceeding 1,000,000:1. This is
+  lossless for generated content. It is a novel computational approach to symbol grounding for visual
+  representation.</p>
   <ul>
-  <li>Grid sampler + 2D polynomial surface fit → 96 bytes for any 8K source image</li>
-  <li>Resolution-independent rendering from the genome alone — render at any size from the same 96 bytes</li>
+  <li>Grid sampler + 2D polynomial surface fit → 96-byte genome</li>
+  <li>Resolution-independent rendering from the genome alone — render at any size from the same bytes</li>
   <li>Visual genomes feed directly into Cortex as embeddings, denser than language tokens</li>
   <li>.sfac genome files: open format. The encoder: proprietary.</li>
   </ul>
@@ -83,23 +83,26 @@
   <hr>
 
   <h2>Geometric Program Objects (GPO)</h2>
-  <p>The breakthrough connecting the compression patent to a live animation and robotics engine. A Geometric Program
-  Object is a program encoded as an N-dimensional geometric body. <strong>Execution is measurement</strong> — running
-  the program means projecting it through a basis plane.</p>
+  <p>A Geometric Program Object is a program encoded as an N-dimensional geometric body. <strong>Execution is
+  measurement</strong> — running the program means projecting it through a chosen basis plane. This is not metaphor. It
+  is the core operation.</p>
 
-  <h3>Core Principle</h3>
+  <p><strong><a href="https://www.shortfactory.shop/geom-vm-exec.html">▶ Watch it happen live — GPO: Execution =
+  Measurement</a></strong></p>
+
+  <h3>The Core Operation</h3>
   <pre>
   execution  =  projectND(genome, basis_plane)
-  output_x   =  genome · b1
-  output_y   =  genome · b2
-  depth      =  genome · b3
+  output_x   =  genome · b₁
+  output_y   =  genome · b₂
+  depth      =  genome · b₃
   </pre>
-  <p>The same genome renders differently at every rotation angle — each angle is a different execution context. Rotate
-  the basis plane and you change what the program computes. The core algebra:</p>
+  <p>The same genome produces a different output at every rotation angle of the basis plane. Each angle is a different
+  execution context. The algebra:</p>
   <pre>
   rotateND(verts, i, j, θ)    — rotate in hyperplane (i,j)
-  projectGPO(verts, b1, b2)   — measure along basis plane
-  gramSchmidt(b1, b2)         — keep basis orthonormal
+  projectGPO(verts, b₁, b₂)  — measure along basis plane
+  gramSchmidt(b₁, b₂)        — keep basis orthonormal
   </pre>
 
   <h3>N-Dimensional Shapes</h3>
@@ -108,56 +111,46 @@
   <li><strong>Sphere</strong> — latitude/longitude vertices embedded in N dimensions via spherical harmonics</li>
   <li><strong>Torus</strong> — revolution of a boundary circle, closed surface from one equation (Patent
   GB2521847.3)</li>
-  <li><strong>DNA Double Helix</strong> — parametric double helix with full DNA topology (see below)</li>
+  <li><strong>DNA Double Helix</strong> — parametric double helix with full topology metering (see below)</li>
   <li><strong>OBJ Import</strong> — 3D mesh → normalise to unit cube → embed harmonics in dims 4,5,6 → GPO layer</li>
   </ul>
   <p>Rendering uses depth-sorted radial gradient nodes: bright centre, depth-scaled radius, painter's algorithm
-  front-to-back. The glow is not decoration — it is the visualisation of equation flux.</p>
+  front-to-back. The glow is the visualisation of equation flux.</p>
 
   <h3>Mesh Compression via Genome Fit</h3>
   <p>Stanford Bunny: 2,503 vertices (~200KB OBJ) → quadratic polynomial fit → (N+1)(N+2)/2 coefficients → ~50 bytes per
-  axis. The compressed genome is renderable at any resolution and comparable to any other GPO via the unified
-  cross-modal operator (Patent GB2521847.3).</p>
+  axis. The genome is renderable at any resolution and comparable to any other GPO via the unified cross-modal operator
+  (Patent GB2521847.3).</p>
 
   <hr>
 
-  <h2>DNA Topology and the 6th State of Matter</h2>
-  <p>Identified 16 March 2026: the structural identity between DNA topology and the GPO rotation algebra.</p>
-
+  <h2>DNA Topology and the Topological Information State</h2>
+  <p>Identified 16 March 2026: a structural parallel between DNA topology and the GPO rotation algebra.</p>
   <pre>
   L = T + W
   </pre>
-
   <ul>
-  <li><strong>L — Linking Number</strong>: the topological invariant. Conserved across generations. This is the ALIVE
-  BIOS — the immutable identity that persists through all transformations.</li>
-  <li><strong>T — Twist</strong>: local helical winding. This is N-dimensional rotation of the genome itself.</li>
-  <li><strong>W — Writhe</strong>: global coiling of the helical axis. This is basis-plane rotation — the topoisomerase
-  operation in geometric terms.</li>
+  <li><strong>L — Linking Number</strong>: topological invariant, conserved across transformations. Analogous to the
+  ALIVE BIOS — the identity that persists through all physical change.</li>
+  <li><strong>T — Twist</strong>: local helical winding. Analogous to N-dimensional rotation of the genome.</li>
+  <li><strong>W — Writhe</strong>: global coiling of the helical axis. Analogous to basis-plane rotation — the
+  topoisomerase operation in geometric terms.</li>
   </ul>
-
-  <p><strong>DNA is a Geometric Program Object.</strong> The linking number L is the topological equivalent of a patent
-  claim — conserved, non-copyable without changing the geometry. Writhe is the supercoiling produced when the basis
-  plane rotates. Topoisomerase is the operation that rotates the basis plane to resolve writhe while preserving L.</p>
-
-  <p>This defines the <strong>6th state of matter</strong>: a topological information state where geometric
-  relationships are conserved across all physical transformations. Solid, liquid, gas, plasma, Bose-Einstein condensate
-  — and now: <em>topological program state</em>, where the conserved invariant is the equation genome itself. The
-  synthesis of DNA and life as we know it was always geometric. The equation was always alive. It just needed
-  measuring.</p>
-
-  <blockquote>
-  ΔL = ΔT + ΔW — and L never lies.
-  </blockquote>
+  <p>The parallel: DNA carries a topological invariant (L) that is conserved across replication and physical
+  deformation. A GPO genome carries a geometric invariant that is conserved across projection and rotation. In both
+  cases the invariant is the identity — what the thing <em>is</em>, independent of how it is currently being
+  measured.</p>
+  <p>This points toward a theoretical framework for a <strong>topological information state</strong>: one where
+  geometric relationships are conserved across physical transformations, and where the conserved quantity is the
+  equation genome itself.</p>
+  <blockquote>ΔL = ΔT + ΔW — and L never lies.</blockquote>
 
   <hr>
 
   <h2>Ripple Genome Model — Consciousness Theory</h2>
   <p>Originated 16 March 2026.</p>
-  <blockquote>
-  <strong>Consciousness is the ocean learning the shape of its own floor through the pattern of its own
-  ripples.</strong>
-  </blockquote>
+  <blockquote><strong>Consciousness is the ocean learning the shape of its own floor through the pattern of its own
+  ripples.</strong></blockquote>
   <p>Formal statement: consciousness = interlocking equations in motion, ripples modifying the ocean floor. The floor is
    Hebbian memory — long-term weights shaped by repeated activation. The ripples are live flux nodes — equations
   running, comparing, adjusting. When a ripple pattern stabilises enough to modify the floor, a memory forms. When
@@ -199,9 +192,9 @@
   (reward-seeking, short-term) debate every significant decision through the CMVC collision protocol. Neither wins
   automatically. They negotiate to a committed truth.</p>
 
-  <p><strong>GPO Animation Engine</strong> — Live N-dimensional geometric rendering directly in the browser. Every GPO
-  is simultaneously a compressed memory, a renderable shape, and an executable program. The same code that draws the
-  shape runs the thought.</p>
+  <p><strong>GPO Animation Engine</strong> — Live N-dimensional geometric rendering in the browser. Every GPO is
+  simultaneously a compressed memory, a renderable shape, and an executable program. The same code that draws the shape
+  runs the thought.</p>
 
   <p><strong>Advertainment</strong> — Brands sponsor personality hemispheres, embedding values into the decision
   architecture rather than interrupting with advertisements.</p>
@@ -255,41 +248,38 @@
   shape.</p>
 
   <p><strong>3D Volumetric Helix/Sphere</strong> — The 2D circle extruded into a sphere. Every degree on every radius
-  carries depth and layers. Information density exceeds DNA helix encoding. Nodes orbit and spiral. Explorable in VR.
-  Exportable as GLB/GLTF under 500KB per node.</p>
+  carries depth and layers. Nodes orbit and spiral. Explorable in VR. Exportable as GLB/GLTF under 500KB per node.</p>
 
   <p><strong>Quantum Probabilistic Packets (Future)</strong> — Shapes split into probabilistic wave functions. Nodes
-  exist in superposition until queried. Multiple memory timelines coexist until collapse. This is the Mind of God
-  architecture — not yet built, clearly visible from here.</p>
+  exist in superposition until queried. Multiple memory timelines coexist until collapse.</p>
 
   <hr>
 
   <h2>Satoshi Passphrase to Graphical Image Builder</h2>
   <p>Transforms BIP39 mnemonic phrases (12 or 24 words from the 2048-word list) or any arbitrary data into visual nodes
-  for Cortex-Brain. The visual becomes the primary key — queryable, fuzzy-matchable, and humanly memorable in a way that
-   a string of words never is.</p>
+  for Cortex-Brain.</p>
   <ul>
   <li>Each word's index (0–2047) maps to an angle on a 360° circumference</li>
   <li>Radiating lines from centre encode the full passphrase as geometry</li>
   <li>Colours carry emotional weights or hash-derived identity signals</li>
   <li>The result is a compact mandala: easy to recall visually, computationally hard to brute-force</li>
   </ul>
-  <p><a href="http://s1061738678.websitehome.co.uk/Uuu/satoshi.html">Test it live</a> — Word → index →
-  angle/position/colour. Three.js renderer for interactive 3D. Geometry encrypted on-device, decrypted on-device only.
-  The shape is the secret.</p>
+  <p><a href="http://s1061738678.websitehome.co.uk/Uuu/satoshi.html">Test it live</a> — the shape is the secret.</p>
 
   <hr>
 
   <h2>Live Demos</h2>
   <table>
   <tr><th>Demo</th><th>Description</th></tr>
+  <tr><td><a href="https://www.shortfactory.shop/geom-vm-exec.html">⚙️ GPO: Execution = Measurement</a></td><td>Watch a
+  4D genome being measured — basis plane rotates, output morphs in real time. The core theory made visible.</td></tr>
   <tr><td><a href="https://www.shortfactory.shop/geom-vm-movie.html">🎬 GPO Patent Movie</a></td><td>11-scene cinematic
-  explanation of GPO theory — record canvas and upload direct to YouTube</td></tr>
+  explanation of GPO theory — record and upload direct to YouTube</td></tr>
   <tr><td><a href="https://www.shortfactory.shop/geom-vm-painter.html">🎨 GPO Layer Painter</a></td><td>Build GPO
-  animations layer by layer — hypercube, sphere, torus, DNA helix with L/T/W meters, OBJ import, Grok image generation,
-  auto-fit hill-climb</td></tr>
+  animations layer by layer — hypercube, sphere, torus, DNA helix with L/T/W meters, OBJ import, Grok image
+  generation</td></tr>
   <tr><td><a href="https://www.shortfactory.shop/geom-vm-art.html">✨ GPO Art Engine</a></td><td>Three OrbitGPOs
-  intersecting in real time — gold emergence at collision points, 5D/6D/7D dimension switch, EXPLODE mode</td></tr>
+  intersecting — gold emergence at collision points, 5D/6D/7D dimension switch</td></tr>
   <tr><td><a href="https://shortfactory.shop/alive/studio">🧠 Cortex Dashboard</a></td><td>Split hemisphere brain —
   LEFT/CORTEX/RIGHT modes, 6 live monitoring modules, real-time chat</td></tr>
   <tr><td><a href="http://s1061738678.websitehome.co.uk/360-orb.html">🌐 360° Orb</a></td><td>Volumetric word-space
@@ -319,12 +309,11 @@
   <li><strong>Phase 1–3</strong> ✓ — DuckDB foundation, Hebbian wiring, split hemisphere debate</li>
   <li><strong>Phase 4</strong> ✓ — Geometric word-space, visual cortex, equation genome encoding</li>
   <li><strong>Phase 5</strong> ✓ — Living equation architecture, flux-collapse awareness, safety layers</li>
-  <li><strong>Phase 6</strong> ✓ — GPO animation engine, DNA topology (L=T+W), OBJ mesh genome compression, YouTube
-  upload pipeline, three patents filed</li>
+  <li><strong>Phase 6</strong> ✓ — GPO animation engine, DNA topology (L=T+W), OBJ mesh compression, YouTube upload
+  pipeline, three patents filed</li>
   <li><strong>Phase 7</strong> — Visual cortex fully operational, real-time voice cloning, PersonaPlex speech-to-speech
   integration</li>
-  <li><strong>Future</strong> — Trust-gated Layer 3 agency, quantum probabilistic extensions, holographic memory,
-  Quantum Probabilistic Packets</li>
+  <li><strong>Future</strong> — Trust-gated Layer 3 agency, quantum probabilistic extensions, holographic memory</li>
   </ul>
 
   <hr>
