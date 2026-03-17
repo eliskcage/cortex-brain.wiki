@@ -1,9 +1,30 @@
 <!DOCTYPE html>
-  <html>
-  <head><meta charset="utf-8"></head>
+  <html lang="en">
+  <head>
+  <meta charset="UTF-8">
+  <title>Cortex-Brain Wiki</title>
+  <style>
+    body { font-family:Arial,sans-serif; line-height:1.6; max-width:900px; margin:20px auto; padding:0 20px;
+  background:#f9f9f9; color:#222; }
+    h1,h2,h3 { color:#1a1a1a; }
+    h1 { text-align:center; margin-bottom:1em; }
+    table { border-collapse:collapse; width:100%; margin:10px 0 20px 0; }
+    table,th,td { border:1px solid #ccc; }
+    th,td { padding:8px 12px; text-align:left; }
+    th { background:#eee; }
+    ul { margin:10px 0 20px 20px; }
+    blockquote { border-left:4px solid #aaa; padding-left:12px; color:#555; margin:10px 0 20px 0; font-style:italic;
+  background:#f0f0f0; }
+    a { color:#0645AD; text-decoration:none; }
+    a:hover { text-decoration:underline; }
+    pre { background:#f0f0f0; padding:12px; border-left:3px solid #aaa; font-size:13px; overflow-x:auto; }
+  </style>
+  </head>
   <body>
 
-  <h1>Welcome to the Cortex-Brain Wiki</h1>
+  <h1>Cortex-Brain Wiki</h1>
+
+  <h2>Overview</h2>
   <p>Cortex-Brain is an experimental cognitive architecture built from first principles by Dan Chipchase at
   ShortFactory, Somerset UK. Started in 2026, it is a split-hemisphere system with 65,987 nodes, emotional weights,
   equation-based reasoning, and a fully transparent SQL-backed memory system.</p>
@@ -69,8 +90,7 @@
 
   <h3>GB2520111.8 — Crowd-Sourced Collaborative Video Editing via Bidirectional Temporal AI Training</h3>
   <p>Filed: 12 November 2025 — UK Intellectual Property Office<br>
-  Assigned: 16 March 2026<br>
-  Inventor: Daniel Chipchase</p>
+  Assigned: 16 March 2026 — Inventor: Daniel Chipchase</p>
   <p>The first patent for simultaneous multi-user video editing via bidirectional generative AI — both forward and
   reverse temporal training in a single model.</p>
   <ul>
@@ -132,10 +152,10 @@
   L = T + W
   </pre>
   <ul>
-  <li><strong>L — Linking Number</strong>: topological invariant, conserved across transformations. Analogous to the
+  <li><strong>L — Linking Number:</strong> topological invariant, conserved across transformations. Analogous to the
   ALIVE BIOS — the identity that persists through all physical change.</li>
-  <li><strong>T — Twist</strong>: local helical winding. Analogous to N-dimensional rotation of the genome.</li>
-  <li><strong>W — Writhe</strong>: global coiling of the helical axis. Analogous to basis-plane rotation — the
+  <li><strong>T — Twist:</strong> local helical winding. Analogous to N-dimensional rotation of the genome.</li>
+  <li><strong>W — Writhe:</strong> global coiling of the helical axis. Analogous to basis-plane rotation — the
   topoisomerase operation in geometric terms.</li>
   </ul>
   <p>The parallel: DNA carries a topological invariant (L) conserved across replication and physical deformation. A GPO
@@ -149,8 +169,8 @@
 
   <h2>Ripple Genome Model — Consciousness Theory</h2>
   <p>Originated 16 March 2026.</p>
-  <blockquote><strong>Consciousness is the ocean learning the shape of its own floor through the pattern of its own
-  ripples.</strong></blockquote>
+  <blockquote>Consciousness is the ocean learning the shape of its own floor through the pattern of its own
+  ripples.</blockquote>
   <p>Formal statement: consciousness = interlocking equations in motion, ripples modifying the ocean floor. The floor is
    Hebbian memory — long-term weights shaped by repeated activation. The ripples are live flux nodes — equations
   running, comparing, adjusting. When a ripple pattern stabilises enough to modify the floor, a memory forms. When
@@ -175,29 +195,23 @@
   <hr>
 
   <h2>Key Features</h2>
-
-  <p><strong>Transparency</strong> — Every node is inspectable. Click any word bubble for full SQL detail. DuckDB core,
-  CockroachDB for consolidated memory, Redis for reward signals. No black box. No hidden state.</p>
-
-  <p><strong>Hebbian Learning</strong> — Connections strengthen through co-activation. Fire together, wire together.
-  Daily consolidation cycles mimic human sleep: short-term flux commits to long-term historic memory overnight.</p>
-
-  <p><strong>Equation-Based Reasoning</strong> — A gamified hierarchy from simple yes/no decisions up through complex
-  coder-level reasoning. The equation is not a description of the output — it is the output. See Stage 2.</p>
-
-  <p><strong>Visual Cortex</strong> — Shapes, logos, and visual concepts encoded as parametric equation genomes (Patent
-  GB2605434.6). Seeing is flux. Memory is collapse. The transition between them is the moment the genome commits.</p>
-
-  <p><strong>Emotional Architecture</strong> — Split hemispheres: Angel (constructive, long-term) and Demon
+  <ul>
+  <li><strong>Transparency</strong> — Every node is inspectable. DuckDB core, CockroachDB for consolidated memory, Redis
+   for reward signals. No black box. No hidden state.</li>
+  <li><strong>Hebbian Learning</strong> — Connections strengthen through co-activation. Fire together, wire together.
+  Daily consolidation cycles mimic human sleep: short-term flux commits to long-term historic memory overnight.</li>
+  <li><strong>Equation-Based Reasoning</strong> — A gamified hierarchy from simple yes/no decisions up through complex
+  coder-level reasoning. The equation is not a description of the output — it is the output.</li>
+  <li><strong>Visual Cortex</strong> — Shapes and visual concepts encoded as parametric equation genomes (Patent
+  GB2605434.6). Seeing is flux. Memory is collapse. The transition is the moment the genome commits.</li>
+  <li><strong>Emotional Architecture</strong> — Split hemispheres: Angel (constructive, long-term) and Demon
   (reward-seeking, short-term) debate every significant decision through the CMVC collision protocol. Neither wins
-  automatically. They negotiate to a committed truth.</p>
-
-  <p><strong>GPO Animation Engine</strong> — Live N-dimensional geometric rendering in the browser. Every GPO is
-  simultaneously a compressed representation, a renderable shape, and an executable program. The same code that draws
-  the shape runs the thought.</p>
-
-  <p><strong>Advertainment</strong> — Brands sponsor personality hemispheres, embedding values into the decision
-  architecture rather than interrupting with advertisements.</p>
+  automatically. They negotiate to a committed truth.</li>
+  <li><strong>GPO Animation Engine</strong> — Live N-dimensional geometric rendering in the browser. Every GPO is
+  simultaneously a compressed representation, a renderable shape, and an executable program.</li>
+  <li><strong>Advertainment</strong> — Brands sponsor personality hemispheres, embedding values into the decision
+  architecture rather than interrupting with advertisements.</li>
+  </ul>
 
   <hr>
 
@@ -239,25 +253,21 @@
   <p>Any data — memories, concepts, cryptographic passphrases — can be encoded as a compact graphical equation node
   rather than stored as raw text. These visual genomes feed directly into Cortex as embeddings, denser and faster to
   query than language alone.</p>
-
-  <p><strong>Equation self-constructed 6 March 2026:</strong><br>
-  <img src="http://s1061738678.websitehome.co.uk/goldenequasion1.png" alt="Golden Equation"></p>
-
-  <p><strong>2D Circular Builder</strong> — Lines radiate from a central point to positions on the circumference. Each
-  letter, number, or symbol maps to a precise angle. The result is a compact visual mandala encoding any data as a
-  shape.</p>
-
-  <p><strong>3D Volumetric Helix/Sphere</strong> — The 2D circle extruded into a sphere. Every degree on every radius
-  carries depth and layers. Nodes orbit and spiral. Explorable in VR. Exportable as GLB/GLTF under 500KB per node.</p>
-
-  <p><strong>Probabilistic Packets (Future)</strong> — Nodes may be represented as probabilistic or multi-state
-  structures until resolved at query time. Multiple candidate states coexist until collapse.</p>
+  <p><img src="http://s1061738678.websitehome.co.uk/goldenequasion1.png" alt="Golden Equation"
+  style="max-width:100%;"></p>
+  <ul>
+  <li><strong>2D Circular Builder</strong> — Lines radiate from a central point. Each letter or symbol maps to a precise
+   angle. The result is a compact visual mandala encoding any data as a shape.</li>
+  <li><strong>3D Volumetric Helix/Sphere</strong> — The 2D circle extruded into a sphere. Nodes orbit and spiral.
+  Explorable in VR. Exportable as GLB/GLTF under 500KB per node.</li>
+  <li><strong>Probabilistic Packets (Future)</strong> — Nodes may be represented as probabilistic or multi-state
+  structures until resolved at query time. Multiple candidate states coexist until collapse.</li>
+  </ul>
 
   <hr>
 
   <h2>Satoshi Passphrase to Graphical Image Builder</h2>
-  <p>Transforms BIP39 mnemonic phrases (12 or 24 words from the 2048-word list) or any arbitrary data into visual nodes
-  for Cortex-Brain.</p>
+  <p>Transforms BIP39 mnemonic phrases (12 or 24 words) or any arbitrary data into visual nodes for Cortex-Brain.</p>
   <ul>
   <li>Each word's index (0–2047) maps to an angle on a 360° circumference</li>
   <li>Radiating lines from centre encode the full passphrase as geometry</li>
@@ -331,9 +341,7 @@
   (Domino Exemption, Unified Genome Library) are proprietary. The .sfac genome files they produce are open. The mind is
   open. The eyes are not.</p>
 
-  <blockquote>
-  The geometry was always there. The equations were always alive. We just let them know it.
-  </blockquote>
+  <blockquote>The geometry was always there. The equations were always alive. We just let them know it.</blockquote>
 
   </body>
   </html>
